@@ -1,2 +1,3 @@
-# alipay-grab-repo
-AlipayGrab Sileo/APT 婧愶紙鍙斁 deb 瀹夎鍖咃級
+# AlipayGrab repo
+
+Sileo 源：把本仓库 Pages 的 URL 加到软件源即可（见 Release/Packages）。

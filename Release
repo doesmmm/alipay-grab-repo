@@ -1,0 +1,6 @@
+Origin: AlipayGrab
+Label: AlipayGrab
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Description: 工具库 AlipayGrab 本地源
