@@ -1,0 +1,31 @@
+Package: com.alipaygrab.toolbox
+Name: 工具库
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: 支付宝收款码工具库 App（SwiftUI）
+Section: Applications
+Maintainer: local
+Author: local
+Depends: firmware (>= 14.0)
+Installed-Size: 364
+Filename: debs/AlipayGrab-app-rootless.deb
+Size: 110146
+MD5sum: 26f697384e60c46991d1fb705c684484
+SHA1: d579b7bfd98f974bd25bfc090934613fbbcb9a4e
+SHA256: fcefacc2bbf1d88bfd3dbae1b3153f10e9160d9b7e8e7ac444e77a1b83f66a4a
+
+Package: com.alipaygrab.tweak
+Name: AlipayGrab
+Version: 1.1
+Architecture: iphoneos-arm64
+Description: Local hook bridge for Alipay payee capture (工具库 companion)
+Section: Tweaks
+Maintainer: local
+Author: local
+Depends: mobilesubstrate
+Installed-Size: 204
+Filename: debs/AlipayGrab-tweak-rootless.deb
+Size: 25312
+MD5sum: 1e7c2dfa14d1dcc0b6d665ab9df05e3f
+SHA1: abb964a4376a10c93d46a6853c951673f782bcd9
+SHA256: a2a66d9f75ed48829b417393df3dacacce5d5350a8ba43c15ec89e1bcaefa30b
