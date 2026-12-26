@@ -9,10 +9,10 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 427
 Filename: debs/AlipayGrab-app-rootful.deb
-Size: 123500
-MD5sum: acd73fa7013ee7877987e451e5ac8a46
-SHA1: 9fe0641e3e0e52fa07a0db7dca7cfd12ec4f057a
-SHA256: 939b67779d6993eb13f29a477f34ecff726ef8cdfa0a186f98d21872b51d9560
+Size: 123478
+MD5sum: fe099e350180253f4cd658e48505d964
+SHA1: 6a5dff10b1d69d03b1a1c51dc364a11a5a52e156
+SHA256: 65bf96a160ee7e6b4c616443b8f1dd8b9823411b6e7bb5286aabe984a8e0aa6b
 
 Package: com.alipaygrab.toolbox
 Name: 工具库
@@ -25,14 +25,14 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 427
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 123514
-MD5sum: 8d381dc79f1a05ad9445e82dca76963f
-SHA1: 2fdd7b729ace3d4015b3db2d86b486c1bc1263ef
-SHA256: 61702c83f02fd3690985164117d83df0cf304d79093f6a650a5ecdb1c8ceec82
+Size: 123546
+MD5sum: 29ae5a329c55e7c6d358d30893f6632e
+SHA1: 410d32412581d1368f2da4cae21a77f00cdff533
+SHA256: 647a9a122d98364b44af4b12fd5afd1773f63e053b18ea910c0f94e4f38f375f
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 1.5
+Version: 1.6
 Architecture: iphoneos-arm
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
@@ -41,14 +41,14 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 220
 Filename: debs/AlipayGrab-tweak-rootful.deb
-Size: 27680
-MD5sum: 5164ee8b1cdba7d3f0a07ed5f8144cd5
-SHA1: 1c801650eaa122e47e43192ccb67756d23afffab
-SHA256: 2e6839b2df19e111a7a3184f4462195c361f73d1b743f4a89b76d29e5402d114
+Size: 29158
+MD5sum: 1b3f04695ceed92c4e7209d5f3e128ec
+SHA1: d23de2e3dd8202c4ac87f363b7a623892c9af77d
+SHA256: d15dfbfd0a432b288f706fc42e598f687b2d93dd884e5631516b383719de0315
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 1.5
+Version: 1.6
 Architecture: iphoneos-arm64
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
@@ -57,7 +57,7 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 220
 Filename: debs/AlipayGrab-tweak-rootless.deb
-Size: 27754
-MD5sum: a6545f7d1ad1deaa5038f3bc79302374
-SHA1: 59c5f836dee460cff00bd35dd14b227078b0e1f2
-SHA256: fd998613d49c00383eaddc3ed5d6f4067607d9328eeab910198a9aa6488ea19d
+Size: 29228
+MD5sum: bf1d4d296000881eb85c7a7371a73cb9
+SHA1: 5348fcaf23270a5d97d16f485102122b1e91e646
+SHA256: 30bce360e6779f20ee44ef5f04d2427de1b5ec668e3a91abe66ef9ab62ec7163
