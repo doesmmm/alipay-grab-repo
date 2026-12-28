@@ -9,10 +9,10 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 559
 Filename: debs/AlipayGrab-app-rootful.deb
-Size: 165266
-MD5sum: 49d267c5a0984cdef91455fcf0b9d357
-SHA1: 1156d8d780c2d1c640a00d9e12021fd1da3f061c
-SHA256: d56778b662d5c1061aa1182c9f8aed256d24c7ac94c50b755bedf68efb452df3
+Size: 165378
+MD5sum: d14b1cdd4ee43ae017a44b0b61f4f134
+SHA1: 5806df8a366af39f5fbe6594daaf00188a4e6d2d
+SHA256: e863f1bcfb24deb633274ce61ef4fa8381fc8cae282723b660a03a812702ccb5
 
 Package: com.alipaygrab.toolbox
 Name: 工具库
@@ -25,14 +25,14 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 559
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 165310
-MD5sum: c038da8318b6323737ad2e4633f70457
-SHA1: 11be61834dc8a5abb48ebfc2405d212359b5fe8b
-SHA256: d9316d9aa55dbcb63bf0282b2a7b68cf252bdc98a9cb65db2821e222e4a5fa3a
+Size: 165452
+MD5sum: 49d8a8f021c723e0d96272fdd1f4e194
+SHA1: 6c1071aceb1c52d298f1ba061d946f2552446326
+SHA256: 3ad2164246429b6f0006e5e364d26d0aaf1c01ef0cb63fd9c5b43eeb9028125f
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 2.4
+Version: 2.5
 Architecture: iphoneos-arm
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
@@ -41,14 +41,14 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 268
 Filename: debs/AlipayGrab-tweak-rootful.deb
-Size: 42562
-MD5sum: 163effbc471877dfd649c6abaee802b1
-SHA1: bda4d2e3be4a0266ce3a92a1405bfab0764c2b2e
-SHA256: c7f3b01d6573f3b36bbb8a4d8cbde725050abbeea66f59437cc3ee9bfda111d7
+Size: 42824
+MD5sum: a2a5a1d1e13d2432a5e566c2ae60630c
+SHA1: 1810ab61a0bc71ad7e1409e93cfadb1a972741cc
+SHA256: 6423736da8002cd9193153a7b84e5f1398beb110bda2a12a0da2ab7a3d9781b1
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 2.4
+Version: 2.5
 Architecture: iphoneos-arm64
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
@@ -57,7 +57,7 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 268
 Filename: debs/AlipayGrab-tweak-rootless.deb
-Size: 42602
-MD5sum: 78d84d0cb421981f0eae7ecda18e8015
-SHA1: 98fcb25216aa590833859c128ca48cad9586ebe2
-SHA256: 460a63a931e942233aab5ae0c10e2a79ab4664656faf818417745e02feca81ab
+Size: 42914
+MD5sum: 51d7e713f3e20c2d951b0eedb94c12d7
+SHA1: 72d565c66ffda096100181feb6aa3eaaded16347
+SHA256: 972b123628c30a0d756c6bff7078d8c96f1e4bf69c1e76bdab8e8ee93ca3cefc
