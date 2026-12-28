@@ -9,10 +9,10 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 540
 Filename: debs/AlipayGrab-app-rootful.deb
-Size: 159134
-MD5sum: 358db1980d046ac6f72b56df412ccc62
-SHA1: 29c3a19f4eb6785bfa5b89fdc05c3ab2b0e8ec49
-SHA256: b45836f83efacf52f47c7cdcc169cff3173be50d9d516d4179ad14d23ae4ee24
+Size: 159120
+MD5sum: 0b800bdf085f00c2baca0eec416d9d80
+SHA1: eba6d7fc21f382faad62b0290b666a4800f98cd5
+SHA256: 3f0e416b4265fa53dc1b290f1bf16cdf06519d5351f133c8b48eab788c21cbc2
 
 Package: com.alipaygrab.toolbox
 Name: 工具库
@@ -25,10 +25,10 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 540
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 159224
-MD5sum: 54be2eb8dd3bbdc2c73deccc63c3695b
-SHA1: 80f9dac1f88b9a7abbd254725a882266b14c273c
-SHA256: e023d1c68ee04fe4769e0cc55d67691b7f1d909157c7eea4e4df822b808e78e2
+Size: 159176
+MD5sum: ec424ddd8ebf74d425c5aa5ff3b8b989
+SHA1: 9e6c23faaf6d52d52ecb43c0915939e14e425b9a
+SHA256: 438df663a8acc2a08166d54807fdc183a0521deb967945e98ccc402ce4b38820
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
@@ -41,10 +41,10 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 268
 Filename: debs/AlipayGrab-tweak-rootful.deb
-Size: 42418
-MD5sum: 705b606e54344f6af592ad04ea2fcfa3
-SHA1: ca4e662c9cae9ea76d435a6b31566b0513cb7906
-SHA256: 2e2d270508e94084b2dc4598f898e54076c0f54bc2476bd8a2952ab4e2b06730
+Size: 42362
+MD5sum: 1f5a2596ace35828477d5042ace353bf
+SHA1: d763fa9d7f46b8e69a93109c21e89c02f0c0e39e
+SHA256: b7ff6b554ac0045714cf68584250dcd18ece583b1e197541efa1928f7cb863d5
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
@@ -57,7 +57,7 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 268
 Filename: debs/AlipayGrab-tweak-rootless.deb
-Size: 42518
-MD5sum: 1d9e2bbe23c8a981285426db5d155eed
-SHA1: e5d6958e2c5bba47a2c74a42ab12fc20b1676b11
-SHA256: 8acbadd9522898febc7888652f0810a8a266613429fe5b0add56b5b3fadab772
+Size: 42454
+MD5sum: f625f49158e9ee6c03366b506fb2c693
+SHA1: a9c01ba6eaa4eba9388896a59b0785fa55008f40
+SHA256: 614c4d42c9080c47c7fd4b07ad4b0c5ab4e56602f37e33e8c6d1458a67190148
