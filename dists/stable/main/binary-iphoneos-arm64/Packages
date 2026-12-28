@@ -7,16 +7,16 @@ Section: Applications
 Maintainer: local
 Author: local
 Depends: firmware (>= 14.0)
-Installed-Size: 559
+Installed-Size: 594
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 165452
-MD5sum: 49d8a8f021c723e0d96272fdd1f4e194
-SHA1: 6c1071aceb1c52d298f1ba061d946f2552446326
-SHA256: 3ad2164246429b6f0006e5e364d26d0aaf1c01ef0cb63fd9c5b43eeb9028125f
+Size: 170262
+MD5sum: 08218a98dc6beb807dd67d59feea07d9
+SHA1: 579bf6a52d9cdd35b0853616a36561c0c239e76a
+SHA256: f09335c480bbfa935e6a5e06f7acd7ed7eabd16992f9879ac392e19f30c41a4b
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 2.5
+Version: 2.6
 Architecture: iphoneos-arm64
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
@@ -25,7 +25,7 @@ Author: local
 Depends: mobilesubstrate
 Installed-Size: 268
 Filename: debs/AlipayGrab-tweak-rootless.deb
-Size: 42914
-MD5sum: 51d7e713f3e20c2d951b0eedb94c12d7
-SHA1: 72d565c66ffda096100181feb6aa3eaaded16347
-SHA256: 972b123628c30a0d756c6bff7078d8c96f1e4bf69c1e76bdab8e8ee93ca3cefc
+Size: 42904
+MD5sum: d573f5423ca9c015845388658c3e4ae8
+SHA1: 757ce3a21d0fbb72efd9223ecde988e3cc496a28
+SHA256: 4c1548e73e4989dae08e88fb0dcb5b4c929ffd5b41982e5032eb864feba40bc6
