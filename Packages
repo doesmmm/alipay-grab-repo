@@ -9,10 +9,10 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 427
 Filename: debs/AlipayGrab-app-rootful.deb
-Size: 123468
-MD5sum: 1f5ab0c50fb7c95cd874e5faa6e40ec5
-SHA1: 0f1c1fd2772ebedcbebd29b692a86c01248f2a8d
-SHA256: a00b069a297e646ac0c8456c3ee097d165c463d5df6020f3fbded24b81d15385
+Size: 123490
+MD5sum: 9be9518f320a48a6040651c15d5b740c
+SHA1: 892ab7d35f56db7a52e4d37827b9976993a5b340
+SHA256: cf465f89ffa0aeeae40dfaba39dc92d61cc991dbe62d61e591b00b3a22b2b87f
 
 Package: com.alipaygrab.toolbox
 Name: 工具库
@@ -25,39 +25,39 @@ Author: local
 Depends: firmware (>= 14.0)
 Installed-Size: 427
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 123546
-MD5sum: 96dd8647dc57d62049c994340d9b38eb
-SHA1: dec02a6f5d2b61111a231b4d4b521f29961184a9
-SHA256: e5063787c0521615fbfe1e16e3d81c16a4a535fbf97ee77d5707c5a1501e29d5
+Size: 123536
+MD5sum: 351258dd19c0528a5597417798aab516
+SHA1: f399a4ef31d76d539f827d232caa0bafd72dc279
+SHA256: 66e0087b22fa7f92b165696274bfd9e5c1e96c4d3e7b1ff289ac92db2523ff52
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 1.8
+Version: 1.9
 Architecture: iphoneos-arm
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
 Maintainer: local
 Author: local
 Depends: mobilesubstrate
-Installed-Size: 220
+Installed-Size: 252
 Filename: debs/AlipayGrab-tweak-rootful.deb
-Size: 30024
-MD5sum: 9a4e695dce8d6101f48785f395abf3fe
-SHA1: 71781432797570b0a929e5a1c973b91263ea9b43
-SHA256: f78459a86f77d78a78a99835df83a239c35d7279d9347aedde19b26ac9841377
+Size: 40840
+MD5sum: c9074c95ce068bb7d1112dfd13446ac5
+SHA1: 063e790304c0c57541ef8471a80f095fcec920bf
+SHA256: 33112434bd8204312f459e3aa930d8361f08932360960ea2c13e0c0e131b84ac
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
-Version: 1.8
+Version: 1.9
 Architecture: iphoneos-arm64
 Description: Local hook bridge for Alipay payee capture (工具库 companion)
 Section: Tweaks
 Maintainer: local
 Author: local
 Depends: mobilesubstrate
-Installed-Size: 220
+Installed-Size: 252
 Filename: debs/AlipayGrab-tweak-rootless.deb
-Size: 30060
-MD5sum: 3345187ccc1353de15b44d32a62a32e4
-SHA1: 73f5a9cce3f70596311443559fb23cf6c2386ce2
-SHA256: 2b70b373fdd63f230750b964753693b349d4342dfa61f4b574c7e172a6a90bdc
+Size: 40852
+MD5sum: d25cb22f43bc86d7ab29eb9df713f82f
+SHA1: 14995f9cc50e293f9b6dba18337f3ae21bbf3d09
+SHA256: a8dead7118accfc430abc6cc3972cbcd30b6be079c606b7c9c055e62e7612463
