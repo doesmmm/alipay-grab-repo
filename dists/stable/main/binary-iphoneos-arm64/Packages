@@ -7,12 +7,12 @@ Section: Applications
 Maintainer: local
 Author: local
 Depends: firmware (>= 14.0)
-Installed-Size: 594
+Installed-Size: 599
 Filename: debs/AlipayGrab-app-rootless.deb
-Size: 170310
-MD5sum: 26cb152d39bc9ba3a645964232f54b8c
-SHA1: 4fb1786baf8548f7c7e6b8c1a64ad8cce7d8f863
-SHA256: 3ba5e5eda827ca16b15b4439e499e913d58364b55cb35ab74289b7b75304b9df
+Size: 174722
+MD5sum: c739540e4a19081613f55845b330f6da
+SHA1: 4a03d955acf0c5c5b413325d840f8d014d210760
+SHA256: dfb25f4e4fb30b4c5dbd71aab75d84d219e5cda5a3f67d8704d0130c7411c87a
 
 Package: com.alipaygrab.tweak
 Name: AlipayGrab
